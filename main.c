@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <math.h>
 int main() {
-  double w,,BMI;
+  double w,h,BMI;
   scanf("%lf %lf",&w, &h);
   BMI =w/((h/100)*(h/100));
 
