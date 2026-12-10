@@ -12,7 +12,7 @@ int main() {
 }else {
     tien = 1*15000 + 4*13000 + (d -5)*11000;
 }
-  printf("%lf",tien);
+  printf("%d\n",(int)tien);
   
 
   return 0;
