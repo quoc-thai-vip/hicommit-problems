@@ -19,6 +19,6 @@ int main() {
   }else if( 0<= dtb && dtb <= 4 ){
     printf("F");
   }
-  }
+
   return 0;
 }
