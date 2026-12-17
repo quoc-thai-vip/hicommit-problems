@@ -4,33 +4,29 @@ int main() {
     double dtb;
     scanf("%lf", &dtb);
 
-    if (9 <= dtb && dtb <= 10) {
+    if (9 <= dtb) {
         printf("A");
     } 
-    else if (8 <= dtb && dtb < 9) {
+    else if (8 <= dtb) {
         printf("B+");
     } 
-    else if (7 <= dtb && dtb < 8) {
+    else if (7 <= dtb) {
         printf("B");
     } 
-    else if (6.5 <= dtb && dtb < 7) {
+    else if (6.5 <= dtb) {
         printf("C+");
     } 
-    else if (5.5 <= dtb && dtb < 6.5) {
+    else if (5.5 <= dtb) {
         printf("C");
     } 
-    else if (5 <= dtb && dtb < 5.5) {
+    else if (5 <= dtb) {
         printf("D+");
     } 
-    else if (4 < dtb && dtb < 5) {
+    else if (4 < dtb) {
         printf("D");
     } 
-    else if (0 <= dtb && dtb <= 4) {
+    else if (0 <= dtb) {
         printf("F");
     }
-    else {
-        printf("Diem khong hop le!");
-    }
-
     return 0;
 }
