@@ -1,11 +1,12 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  int n;
+  long long tong = 0;
+  scanf("%d", &n );
+  for ( int i=1 ; i <= n ; i++){
+    tong += i;
+  }
+  printf("%lld", sum);
+  return 0;
 }
