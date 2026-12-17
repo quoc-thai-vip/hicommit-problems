@@ -22,10 +22,10 @@ int main() {
     else if (5 <= dtb) {
         printf("D+");
     } 
-    else if (4 < dtb) {
+    else if (4 <= dtb) {
         printf("D");
     } 
-    else if (0 <= dtb) {
+    else {
         printf("F");
     }
     return 0;
